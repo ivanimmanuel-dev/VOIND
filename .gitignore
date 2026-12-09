@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+.env
+.env.*
+
+# Recorded sessions and footage stay local
+sessions/
+samples/
+recordings/
+
+# Prepared animations stay local
+assets/local/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.m4v
+*.wmv
+
+# Calibration files describe a specific camera
+calibration*.json
+
+# Credentials
+*.pem
+*.key
+secrets.*
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
